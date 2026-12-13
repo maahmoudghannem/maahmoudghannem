@@ -1,4 +1,4 @@
-<img src="assets/header.png" alt="Mahmoud Ghanem, Mobile Software Engineer" width="100%">
+<img src="assets/header.jpg" alt="Mahmoud Ghanem, Mobile Software Engineer" width="100%">
 
 <p align="center">
   <a href="https://maahmoudghannem.github.io"><img src="https://img.shields.io/badge/Portfolio-2f52d9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
@@ -16,15 +16,15 @@ Open to **full-time, contract, freelance and per-project** work.
 
 ## Featured projects
 
-### ShopCraft
+### Reelio
 
-<img src="assets/shopcraft.png" alt="ShopCraft app screens in English and Arabic" width="100%">
+<img src="assets/reelio.jpg" alt="Reelio feature modules and shared core" width="100%">
 
-A shopping app in **Arabic and English** with full RTL support: an animated intro, sign in and sign up with validation, a featured products carousel, collections in grid and list views, and offers.
+A movie discovery app built on the TMDB API (in active development), structured as independent feature modules over a shared core so the codebase stays easy to grow: auth, home feeds, search with filters, movie details with cast, trailers and reviews, and a local-first watchlist.
 
-`Flutter` `Localization (AR / EN)` `cached_network_image` `smooth_page_indicator`
+`Flutter` `Cubit / MVVM` `Dio` `GetIt` `GoRouter` `Hive` `Secure storage` `AR / EN`
 
-[View the code](https://github.com/maahmoudghannem/shop_craft)
+[View the code](https://github.com/maahmoudghannem/reelio)
 
 ### Runway
 
@@ -69,11 +69,6 @@ A fashion shopping app with a video home screen, category browsing and filters, 
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=maahmoudghannem&show_icons=true&hide_border=true&count_private=true&title_color=2f52d9&icon_color=2f52d9" alt="GitHub stats">
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maahmoudghannem&layout=compact&hide_border=true&title_color=2f52d9" alt="Top languages">
 </p>
-
-## Education
-
-**B.Sc. in Computers and Artificial Intelligence**, Monoufia National University, 2022 – 2026<br>
-Major: IoT and Big Data Analytics
 
 ## Courses and certificates
 
