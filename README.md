@@ -1,56 +1,57 @@
-<h1>Hi, I'm Mahmoud Ghanem</h1>
+## Mahmoud Ghanem
 
-<p><strong>Mobile Software Engineer</strong> in Cairo, Egypt. I build Flutter apps for Android and iOS, and the Laravel backends behind them.</p>
+**Mobile Software Engineer.** I build mobile apps with Flutter and Dart, from UI design to state management, API integration and release, with Laravel on the backend when a project needs it.
 
-<p>
-  <a href="https://maahmoudghannem.github.io"><img src="https://img.shields.io/badge/Portfolio-maahmoudghannem.github.io-2f52d9?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/mahmoud-ghannem"><img src="https://img.shields.io/badge/LinkedIn-mahmoud--ghannem-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:maahmoudghannem@gmail.com"><img src="https://img.shields.io/badge/Email-maahmoudghannem%40gmail.com-3fbf8f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+Alongside development, I teach programming at **Codk Academy** and robotics and programming at **Discovery AST**, where I mentor student teams and review their code.
 
-## About me
+[Portfolio](https://maahmoudghannem.github.io) · [LinkedIn](https://www.linkedin.com/in/mahmoud-ghannem) · [Email](mailto:maahmoudghannem@gmail.com)
 
-- 2+ years building mobile apps with Flutter and Dart
-- I care about clean UI, solid state management and code that other people can pick up
-- Open to **full-time roles, contracts, freelance and per-project work**
+### Experience
 
-## Featured work
-
-| Project | What it is | Built with |
+| Role | Where | When |
 | --- | --- | --- |
-| **[Runway](https://github.com/maahmoudghannem/runway)** | Fashion shopping app with a video home screen, category filters, product pages with size and fit details, and returns | Flutter, Dart, video_player, flutter_svg |
-| **[Tadreeb](https://tadreebcamp.com)** | Work-simulation training platform. I worked on it as a developer | Laravel, PHP |
+| Technical Programming Instructor | Codk Academy, remote, part-time | Aug 2026 – present |
+| Technical Robotics and Programming Instructor | Discovery AST, Monoufia, full-time | Nov 2025 – present |
+| Developer | [Tadreeb](https://tadreebcamp.com), work-simulation training platform (Laravel) | |
 
-## Tech stack
+### Projects
 
-**Mobile**<br>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
-<img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS">
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Runway](https://github.com/maahmoudghannem/runway) | Fashion shopping app with a video home screen, category filters, product pages with size and fit details, and returns. | Flutter, custom widgets, video_player |
+| Urban Kicks | E-commerce app built from scratch: custom UI, Firebase authentication and storage, and REST APIs for products and orders. | Flutter, Firebase, BLoC/Cubit, MVVM, REST APIs |
+| [Shop Craft](https://github.com/maahmoudghannem/shop_craft) | Shopping app in Arabic and English, with an animated intro, sign-in with validation, product carousel, collections and offers. | Flutter, localization, cached_network_image |
+| Bookly | Books app that fetches its data from an external API, with AI-powered features for content. | Flutter, BLoC, MVVM, REST APIs |
+| [Notes App](https://github.com/maahmoudghannem/notes_app) | Offline notes app: add, edit and color-code notes, all stored on the device. | Flutter, Cubit, Hive |
+| [Wave Chat](https://github.com/maahmoudghannem/wave_chat) | Real-time chat with Firebase sign-in and live message updates. | Flutter, Firebase Auth, Cloud Firestore |
 
-**State and data**<br>
-<img src="https://img.shields.io/badge/Bloc%20%2F%20Cubit-13B9FD?style=flat-square" alt="Bloc and Cubit">
-<img src="https://img.shields.io/badge/GetX-8A2BE2?style=flat-square" alt="GetX">
-<img src="https://img.shields.io/badge/GetIt-555555?style=flat-square" alt="GetIt">
-<img src="https://img.shields.io/badge/Hive-FFB300?style=flat-square" alt="Hive">
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-<img src="https://img.shields.io/badge/Dio-0D47A1?style=flat-square" alt="Dio">
+### Stack
 
-**Backend and tools**<br>
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase">
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
+**Mobile:** Flutter · Dart · Android · BLoC/Cubit · GetX · GetIt · MVVM · Clean Architecture
+**Data and backend:** REST APIs · Dio · Firebase · Hive · SQLite · Laravel · PHP · SQL
+**Languages:** Dart · Java · Python · C/C++ · JavaScript · HTML/CSS
+**Tools:** Git/GitHub · Postman · Figma · Android Studio · VS Code
+**Concepts:** OOP · SOLID · Design Patterns
 
-## GitHub stats
+### Education
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maahmoudghannem&show_icons=true&hide_border=true&theme=default&title_color=2f52d9&icon_color=2f52d9&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maahmoudghannem&layout=compact&hide_border=true&title_color=2f52d9" alt="Top languages">
-</p>
+**B.Sc. in Computers and Artificial Intelligence**, Monoufia National University, 2022 – 2026
+Major: IoT and Big Data Analytics
 
-## Let's work together
+### Courses and certificates
 
-Have an app to build? Email me at **maahmoudghannem@gmail.com** or message me on [LinkedIn](https://www.linkedin.com/in/mahmoud-ghannem).
+- Mobile Development, Sprints x Microsoft Summer Camp (certified)
+- Complete Flutter and Dart Development Course, Udemy (certified)
+- Flutter Advanced: Bloc and MVVM Pattern
+- Flutter and Google Maps Integration
+- CCNA 200-301, Jeremy's IT Lab
+- Mastering Python, Osama Elzero
+
+### Languages
+
+Arabic (native) · English (intermediate) · German (beginner)
+
+### Contact
+
+Open to full-time roles, contracts, freelance and per-project work, remote or on-site in Egypt.
+Email: [maahmoudghannem@gmail.com](mailto:maahmoudghannem@gmail.com)
